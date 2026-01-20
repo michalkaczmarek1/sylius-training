@@ -9,7 +9,7 @@ use Sylius\Resource\Model\CodeAwareInterface;
 use Sylius\Resource\Model\ResourceInterface;
 
 #[ORM\Entity]
-#[ORM\Table('sylius_game_type')]
+#[ORM\Table(name: 'sylius_game_type')]
 class GameType implements ResourceInterface, CodeAwareInterface
 {
 
